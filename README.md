@@ -4,7 +4,7 @@
 
 # judge-thankful-note-gb
 
-A short note that thanks the judge by showing two texts read in both orders, and the sheet set aside smoothed once and left flat.
+A short note written for the judge who reads two entries at a time, in both orders, and chooses with care.
 
 `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts && cat out/entry.txt`
 
